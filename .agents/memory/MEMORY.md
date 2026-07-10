@@ -1,0 +1,1 @@
+- [Slaivex One Architecture](slaivex-one-architecture.md) — full-stack biz mgmt app; auth via in-memory token store; demo creds demo@slaivex.com/demo1234; codegen quirks noted.

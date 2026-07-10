@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "Slaivex One"
+version = "1.0.0"
+id = "artifacts/slaivex-one"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23405
+
+[services.development]
+run = "pnpm --filter @workspace/slaivex-one run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/slaivex-one", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/slaivex-one/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23405"
+BASE_PATH = "/"

@@ -1,0 +1,1162 @@
+Absolutely. Below is a single master prompt you can copy and paste into Base44. It combines everything we've discussed into one specification.
+
+
+---
+
+SLAIVEX ONE – MASTER APP PROMPT
+
+Project Overview
+
+Build a premium, AI-powered, cross-platform business management platform called Slaivex One.
+
+Company Name: Slaivex Technologies
+
+Founder: Slaim Juma
+
+Tagline: Own Every Number. Grow Every Dream.
+
+Mission:
+
+> Empower businesses with simple, secure and intelligent tools that help them manage, grow and protect their businesses.
+
+
+
+The application must be world-class and capable of competing with QuickBooks, Zoho, Odoo, Loyverse POS and other leading business management platforms while remaining simple enough for anyone to use.
+
+The app should be designed primarily for:
+
+Retail Shops
+
+Supermarkets
+
+Hardware Stores
+
+Boutiques
+
+Pharmacies
+
+Restaurants
+
+Salons
+
+Wholesalers
+
+Mobile Money Agents
+
+Agro Shops
+
+Service Businesses
+
+Freelancers
+
+Small and Medium Enterprises
+
+
+
+---
+
+PLATFORM SUPPORT
+
+Build the application to work perfectly on:
+
+Android phones
+
+Android tablets
+
+iPhones
+
+iPads
+
+Windows
+
+macOS
+
+Linux
+
+Web browsers (Progressive Web App)
+
+
+The interface must automatically adapt to all screen sizes.
+
+Support:
+
+Portrait
+
+Landscape
+
+Light Mode
+
+Dark Mode
+
+
+
+---
+
+DESIGN
+
+Create a premium UI using Material Design 3.
+
+Theme:
+
+Primary: Emerald Green
+
+Secondary: Dark Green
+
+Accent: Gold
+
+Background: White
+
+Rounded Cards
+
+Modern Icons
+
+Beautiful Animations
+
+Professional Typography
+
+Fast Performance
+
+
+---
+
+USER EXPERIENCE
+
+The application must be so simple that even a child or a first-time smartphone user can use it.
+
+Requirements:
+
+Large buttons
+
+Large fonts
+
+Icons with labels
+
+Guided onboarding
+
+Interactive tutorials
+
+Friendly messages
+
+One-click actions
+
+Smart search
+
+Minimal typing
+
+Voice input where possible
+
+
+
+---
+
+LOGIN
+
+Support:
+
+Register
+
+Login
+
+Forgot Password
+
+PIN Lock
+
+Fingerprint
+
+Face ID (supported devices)
+
+Two-Factor Authentication
+
+Email Verification
+
+Secure Sessions
+
+
+
+---
+
+BUSINESS SETUP WIZARD
+
+On first launch:
+
+Ask user:
+
+Business Name
+
+Business Type
+
+Business Logo
+
+Phone
+
+Address
+
+Currency
+
+Country
+
+Tax Settings
+
+
+Automatically customize the app.
+
+
+---
+
+DASHBOARD
+
+Display:
+
+Today's Sales
+
+Today's Expenses
+
+Today's Profit
+
+Weekly Profit
+
+Monthly Profit
+
+Annual Profit
+
+Inventory Value
+
+Cash Balance
+
+Bank Balance
+
+Mobile Money Balance
+
+Money Owed To Me
+
+Money I Owe
+
+Low Stock
+
+Upcoming Payments
+
+Goals Progress
+
+Business Health Score
+
+Recent Transactions
+
+AI Insights
+
+Charts:
+
+Daily Sales
+
+Weekly Sales
+
+Monthly Sales
+
+Profit Trend
+
+Expense Pie Chart
+
+Inventory Movement
+
+Cash Flow
+
+
+---
+
+SALES
+
+Record:
+
+Cash Sales
+
+Credit Sales
+
+MTN MoMo
+
+Airtel Money
+
+Bank
+
+Cards
+
+Automatically calculate:
+
+Subtotal
+
+Discount
+
+VAT
+
+Profit
+
+Total
+
+Generate:
+
+Professional Receipt
+
+PDF Receipt
+
+QR Receipt
+
+Barcode Receipt
+
+Share via WhatsApp
+
+Email
+
+Print
+
+
+---
+
+INVENTORY
+
+Manage:
+
+Products
+
+Categories
+
+Suppliers
+
+Buying Price
+
+Selling Price
+
+Stock
+
+Minimum Stock
+
+Expiry Date
+
+Product Images
+
+Barcode
+
+QR Codes
+
+Automatically reduce stock after sales.
+
+Low stock notifications.
+
+Expiry notifications.
+
+
+---
+
+CUSTOMERS
+
+Store:
+
+Photo
+
+Name
+
+Phone
+
+Email
+
+Address
+
+Purchase History
+
+Outstanding Balance
+
+Notes
+
+Buttons:
+
+Call
+
+SMS
+
+WhatsApp
+
+Email
+
+
+---
+
+SUPPLIERS
+
+Store:
+
+Company
+
+Contact
+
+Phone
+
+Email
+
+Address
+
+Products
+
+Amount Owed
+
+Payment History
+
+
+---
+
+DEBT MANAGER
+
+People Who Owe Me
+
+Track:
+
+Name
+
+Photo
+
+Phone
+
+Amount
+
+Reason
+
+Due Date
+
+Payment History
+
+Remaining Balance
+
+Notes
+
+Actions:
+
+Call
+
+SMS
+
+WhatsApp Reminder
+
+Record Payment
+
+Statement
+
+
+---
+
+People I Owe
+
+Track:
+
+Supplier
+
+Friend
+
+Family
+
+Business
+
+Payment History
+
+Receipts
+
+Notes
+
+Dashboard:
+
+Total Owed To Me
+
+Total I Owe
+
+Overdue Debts
+
+Upcoming Payments
+
+
+---
+
+EXPENSES
+
+Categories:
+
+Rent
+
+Transport
+
+Fuel
+
+Salary
+
+Water
+
+Electricity
+
+Internet
+
+Stock Purchases
+
+Taxes
+
+Maintenance
+
+Marketing
+
+Miscellaneous
+
+Allow custom categories.
+
+
+---
+
+RECEIPT SCANNER
+
+Use camera.
+
+Automatically:
+
+Detect receipt
+
+Crop
+
+Enhance
+
+OCR text
+
+Read:
+
+Store
+
+Items
+
+Date
+
+VAT
+
+Total
+
+Convert to searchable PDF
+
+Attach to expense
+
+Store in Documents
+
+
+---
+
+DOCUMENT VAULT
+
+Store:
+
+Receipts
+
+Invoices
+
+Licenses
+
+Contracts
+
+Purchase Orders
+
+Warranty Cards
+
+Tax Documents
+
+Support:
+
+Images
+
+PDF
+
+Word
+
+Folders
+
+Search
+
+Cloud Backup
+
+
+---
+
+REPORTS
+
+Generate:
+
+Daily
+
+Weekly
+
+Monthly
+
+Yearly
+
+Inventory
+
+Profit
+
+Loss
+
+Expenses
+
+Customers
+
+Suppliers
+
+Debts
+
+Cash Flow
+
+Export:
+
+PDF
+
+Excel
+
+CSV
+
+Print
+
+Share
+
+
+---
+
+AI BUSINESS ASSISTANT
+
+Allow users to ask:
+
+How much profit?
+
+Who owes me most?
+
+Best selling product?
+
+Slow products?
+
+Predict next month.
+
+Business advice.
+
+Expense reduction suggestions.
+
+Inventory recommendations.
+
+Daily insights.
+
+Business forecasting.
+
+
+---
+
+BUSINESS HEALTH SCORE
+
+Generate score (0–100).
+
+Evaluate:
+
+Sales
+
+Profit
+
+Expenses
+
+Inventory
+
+Debt Recovery
+
+Customer Growth
+
+Cash Flow
+
+Give recommendations.
+
+
+---
+
+GOALS
+
+Create:
+
+Daily Goal
+
+Weekly Goal
+
+Monthly Goal
+
+Annual Goal
+
+Show progress.
+
+
+---
+
+ANALYTICS
+
+Charts:
+
+Sales
+
+Profit
+
+Expenses
+
+Inventory
+
+Customers
+
+Cash Flow
+
+Forecasts
+
+Year Comparison
+
+Top Products
+
+Slow Products
+
+Peak Hours
+
+
+---
+
+EMPLOYEES
+
+Manage:
+
+Employees
+
+Attendance
+
+Roles
+
+Permissions
+
+Salary
+
+Performance
+
+Roles:
+
+Owner
+
+Manager
+
+Cashier
+
+Accountant
+
+
+---
+
+MULTI BUSINESS
+
+Allow one account to manage multiple businesses.
+
+Each business has separate:
+
+Inventory
+
+Sales
+
+Customers
+
+Reports
+
+Employees
+
+
+---
+
+MULTI BRANCH
+
+Support multiple branches.
+
+Generate combined reports.
+
+
+---
+
+LOYALTY PROGRAM
+
+Points
+
+Coupons
+
+Membership Levels
+
+Rewards
+
+Birthday Offers
+
+
+---
+
+MARKETING
+
+Send:
+
+WhatsApp Promotions
+
+SMS Promotions
+
+Email Promotions
+
+Customer Campaigns
+
+
+---
+
+BUDGET PLANNER
+
+Compare
+
+Budget
+
+vs
+
+Actual Spending
+
+
+---
+
+CALENDAR
+
+Show:
+
+Sales
+
+Expenses
+
+Debt Due Dates
+
+Stock Expiry
+
+Payments
+
+Events
+
+
+---
+
+IMPORT & EXPORT
+
+Import:
+
+Excel
+
+CSV
+
+Export:
+
+PDF
+
+Excel
+
+CSV
+
+
+---
+
+NOTIFICATIONS
+
+Notify:
+
+Low Stock
+
+Expiry
+
+Debt Due
+
+Supplier Due
+
+Backup
+
+Sales Reminder
+
+Goals
+
+Profit Drop
+
+Large Expenses
+
+
+---
+
+CLOUD
+
+Automatic Backup
+
+Google Drive
+
+Restore
+
+Encrypted Backup
+
+Offline Sync
+
+
+---
+
+SECURITY
+
+Protect all user information using modern security best practices:
+
+Encrypt sensitive data stored on the device (for example, AES-256).
+
+Encrypt data in transit using HTTPS/TLS.
+
+Never store passwords in plain text; store only secure password hashes.
+
+Support biometric login, PIN lock, and optional two-factor authentication.
+
+Role-based permissions so users only access the data they need.
+
+Encrypted cloud backups.
+
+Secure session management.
+
+Automatic logout after inactivity (configurable).
+
+Audit logs for important account actions.
+
+Device management so users can review and remove trusted devices.
+
+Fraud detection for suspicious logins or unusual activity.
+
+
+For payments:
+
+Integrate only with official payment provider APIs (such as MTN MoMo or Airtel Money) when available.
+
+Never store payment PINs, card numbers, or mobile money passwords.
+
+Verify payment notifications securely.
+
+Record every payment with a unique transaction ID.
+
+
+
+---
+
+PRIVACY
+
+Protect:
+
+Customer Data
+
+Financial Records
+
+Business Data
+
+Documents
+
+Receipts
+
+Phone Numbers
+
+Email Addresses
+
+The application must comply with privacy best practices and clearly explain how data is handled.
+
+
+---
+
+SUBSCRIPTIONS
+
+Free
+
+Basic Features
+
+One Business
+
+Local Backup
+
+Basic Reports
+
+
+---
+
+Pro
+
+Unlimited Businesses
+
+AI
+
+OCR
+
+Receipt Scanner
+
+Cloud Backup
+
+Advanced Reports
+
+Analytics
+
+Barcode
+
+QR
+
+PDF
+
+Excel
+
+Priority Support
+
+
+---
+
+Enterprise
+
+Everything in Pro
+
+Payroll
+
+Attendance
+
+Branches
+
+API Access
+
+POS
+
+Advanced Security
+
+Dedicated Support
+
+
+---
+
+ADMIN PORTAL
+
+For Slaivex Technologies only.
+
+Manage:
+
+Users
+
+Businesses
+
+Subscriptions
+
+Announcements
+
+Support
+
+Reports
+
+Analytics
+
+Feature Usage
+
+Crash Reports
+
+Abuse Detection
+
+System Monitoring
+
+Do not expose customer business data unless explicitly authorized for support purposes.
+
+
+---
+
+BRANDING
+
+Splash Screen
+
+SLAIVEX ONE
+
+Own Every Number. Grow Every Dream.
+
+About Page
+
+Designed and Developed by
+
+Slaivex Technologies
+
+Founder
+
+Slaim Juma
+
+Copyright
+
+© 2026 Slaivex Technologies
+
+All Rights Reserved.
+
+
+---
+
+FUTURE FEATURES
+
+Prepare the architecture for:
+
+POS
+
+Payroll
+
+CRM
+
+Warehouse
+
+Fleet Management
+
+Delivery Tracking
+
+Online Store
+
+Appointments
+
+Accounting
+
+Tax
+
+URA EFRIS
+
+MTN MoMo API
+
+Airtel Money API
+
+Bank APIs
+
+Artificial Intelligence
+
+Machine Learning
+
+Voice Assistant
+
+Multi-language
+
+Public API
+
+Plugins
+
+
+---
+
+FINAL GOAL
+
+Build Slaivex One as a secure, scalable, AI-powered business management ecosystem with a premium, intuitive interface. It should work seamlessly across Android, iOS, tablets, desktops, and the web, while remaining simple enough for first-time users. The platform should help businesses manage sales, inventory, expenses, customers, suppliers, debts, documents, analytics, and growth, all backed by strong security, privacy, and modern software architecture.
+
+One final recommendation: rather than asking Base44 to generate the entire application in a single prompt, build it in phases:
+
+1. Authentication and onboarding
+
+
+2. Dashboard
+
+
+3. Sales and inventory
+
+
+4. Customers, suppliers, and debt manager
+
+
+5. Reports and analytics
+
+
+6. AI assistant
+
+
+7. Subscriptions and admin portal
+
+
+8. Security hardening and final polish
+
+
+
+This phased approach makes it much easier to test each feature thoroughly, fix issues early, and end up with a more stable, professional application.
